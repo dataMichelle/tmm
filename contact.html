@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Contact – The Magnificat Method</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="nav-logo">M</a>
+        <nav class="nav-links">
+          <a href="index.html" class="nav-pill">Home</a>
+          <a href="services.html" class="nav-pill">Services</a>
+          <a href="gallery.html" class="nav-pill">Gallery</a>
+          <a href="about.html" class="nav-pill">About</a>
+          <a href="faq.html" class="nav-pill">FAQ</a>
+          <a href="pricing.html" class="nav-pill">Pricing</a>
+        </nav>
+        <a href="contact.html" class="nav-contact">Contact</a>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="section section--light">
+        <div class="container">
+          <div class="stack-center">
+            <h1 class="section-title">Contact</h1>
+            <p class="section-subtitle">
+              Share a bit about your space and goals. We'll follow up with next steps.
+            </p>
+
+            <form class="form">
+              <div class="form-group">
+                <label for="name" class="form-label">Name</label>
+                <input id="name" type="text" class="form-input" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input id="email" type="email" class="form-input" required />
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" rows="4" class="form-textarea" required></textarea>
+              </div>
+
+              <!-- This is just visual. You can hook up Formspree / Netlify later. -->
+              <button type="submit" class="btn-primary" style="width: 100%; margin-top: 0.5rem;">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-col">
+          <div class="footer-title">Phone</div>
+          <a href="tel:555-555-5555">(555) 555-5555</a>
+          <div class="footer-title" style="margin-top: 0.75rem;">Email</div>
+          <a href="mailto:hello@example.com">hello@example.com</a>
+          <div style="margin-top: 1rem;">
+            <a href="intake.html" class="btn-primary">Request Consultation</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-title">Explore</div>
+          <div><a href="gallery.html">Gallery</a></div>
+          <div><a href="services.html">Services</a></div>
+          <div><a href="pricing.html">Pricing</a></div>
+        </div>
+        <div class="footer-col footer-logo">
+          <img src="images/logo-1.png" alt="The Magnificat Method Logo" />
+        </div>
+        <div class="footer-col" style="text-align: right;">
+          <div class="footer-title">Follow me</div>
+          <div class="footer-social">
+            <a class="social-icon" href="#" aria-label="Instagram">📸</a>
+            <a class="social-icon" href="#" aria-label="LinkedIn">in</a>
+            <a class="social-icon" href="#" aria-label="Facebook">f</a>
+            <a class="social-icon" href="#" aria-label="TikTok">♬</a>
+            <a class="social-icon" href="#" aria-label="X">𝕏</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="year-placeholder">2025</span> The Magnificat Method. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Client Intake Form – The Magnificat Method</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="nav-logo">M</a>
+
+        <nav class="nav-links">
+          <a href="index.html" class="nav-pill">Home</a>
+          <a href="services.html" class="nav-pill">Services</a>
+          <a href="gallery.html" class="nav-pill">Gallery</a>
+          <a href="about.html" class="nav-pill">About</a>
+          <a href="faq.html" class="nav-pill">FAQ</a>
+          <a href="pricing.html" class="nav-pill">Pricing</a>
+          <!-- optional: show this in the main nav -->
+          <a href="contact.html" class="nav-pill">Contact</a>
+        </nav>
+
+        <a href="intake.html" class="nav-contact">Client Intake</a>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="page-main">
+      <section class="section section--light">
+        <div class="container">
+          <div class="section-header">
+            <h1 class="section-title">Client Intake Form</h1>
+            <p class="section-subtitle">
+              Help us understand your home, schedule, and goals so we can make the most
+              of our time together.
+            </p>
+          </div>
+
+          <form class="form form--wide" action="#" method="post">
+            <!-- CLIENT INFO -->
+            <h2 class="form-section-heading">Client Information</h2>
+
+            <div class="form-group">
+              <label for="name" class="form-label">Name</label>
+              <input id="name" name="name" type="text" class="form-input" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone" class="form-label">Phone</label>
+              <input id="phone" name="phone" type="tel" class="form-input" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input id="email" name="email" type="email" class="form-input" required />
+            </div>
+
+            <div class="form-group">
+              <label for="address" class="form-label">Address</label>
+              <textarea id="address" name="address" rows="2" class="form-textarea"></textarea>
+            </div>
+
+            <!-- SPECIFICS -->
+            <h2 class="form-section-heading">Home &amp; Household</h2>
+
+            <div class="form-group">
+              <span class="form-label">Do you have any pets?</span>
+              <div class="form-options-inline">
+                <label>
+                  <input type="radio" name="pets" value="Yes" /> Yes
+                </label>
+                <label>
+                  <input type="radio" name="pets" value="No" /> No
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label">Are there multiple residents in the home?</span>
+              <div class="form-options-inline">
+                <label>
+                  <input type="radio" name="multiple_residents" value="Yes" /> Yes
+                </label>
+                <label>
+                  <input type="radio" name="multiple_residents" value="No" /> No
+                </label>
+              </div>
+            </div>
+
+            <!-- GOALS / EXPECTATIONS -->
+            <h2 class="form-section-heading">Goals &amp; Expectations</h2>
+
+            <div class="form-group">
+              <label for="project_types" class="form-label">Project Type(s)</label>
+              <textarea
+                id="project_types"
+                name="project_types"
+                rows="2"
+                class="form-textarea"
+                placeholder="e.g., closet, pantry, laundry room, whole-home, paperwork, etc."
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="areas_of_concern" class="form-label">Area(s) of Concern</label>
+              <textarea
+                id="areas_of_concern"
+                name="areas_of_concern"
+                rows="3"
+                class="form-textarea"
+                placeholder="Which specific spaces feel the most overwhelming right now?"
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="notes" class="form-label">Notes</label>
+              <textarea
+                id="notes"
+                name="notes"
+                rows="3"
+                class="form-textarea"
+                placeholder="Anything else you’d like us to know?"
+              ></textarea>
+            </div>
+
+            <!-- REFERRAL SOURCE -->
+            <h2 class="form-section-heading">Referral Source</h2>
+
+            <div class="form-group">
+              <label for="referral" class="form-label">How did you hear about us?</label>
+              <textarea
+                id="referral"
+                name="referral"
+                rows="2"
+                class="form-textarea"
+                placeholder="Friend, parish, social media, online search, etc."
+              ></textarea>
+            </div>
+
+            <!-- PAYMENT PREFERENCES -->
+            <h2 class="form-section-heading">Payment Preferences</h2>
+
+            <div class="form-group">
+              <span class="form-label">Preferred Payment Method</span>
+              <div class="form-options-inline">
+                <label>
+                  <input type="radio" name="payment_method" value="Zelle" /> Zelle
+                </label>
+                <label>
+                  <input type="radio" name="payment_method" value="Venmo" /> Venmo
+                </label>
+                <label>
+                  <input type="radio" name="payment_method" value="Paypal" /> PayPal
+                </label>
+                <label>
+                  <input type="radio" name="payment_method" value="Cash" /> Cash
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="payment_family_friend" class="form-label">
+                Payment notes (e.g., Friends &amp; Family on Zelle/Venmo/PayPal)
+              </label>
+              <textarea
+                id="payment_family_friend"
+                name="payment_family_friend"
+                rows="2"
+                class="form-textarea"
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="social_media" class="form-label">Social Media Handle (optional)</label>
+              <input
+                id="social_media"
+                name="social_media"
+                type="text"
+                class="form-input"
+                placeholder="@username"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="other_payment" class="form-label">Other Payment Notes</label>
+              <textarea
+                id="other_payment"
+                name="other_payment"
+                rows="2"
+                class="form-textarea"
+              ></textarea>
+            </div>
+
+            <!-- APPOINTMENT SCHEDULING -->
+            <h2 class="form-section-heading">Appointment Scheduling</h2>
+
+            <div class="form-group">
+              <span class="form-label">Preferred Days</span>
+              <div class="form-options-inline">
+                <label>
+                  <input type="checkbox" name="preferred_days[]" value="Weekday" /> Weekday
+                </label>
+                <label>
+                  <input type="checkbox" name="preferred_days[]" value="Weekend" /> Weekend
+                </label>
+                <label>
+                  <input type="checkbox" name="preferred_days[]" value="Flexible" /> Flexible
+                </label>
+              </div>
+              <label for="specific_days" class="form-label" style="margin-top: 0.35rem;">
+                Specific days (if any)
+              </label>
+              <input
+                id="specific_days"
+                name="specific_days"
+                type="text"
+                class="form-input"
+                placeholder="e.g., Mondays and Wednesdays"
+              />
+            </div>
+
+            <div class="form-group">
+              <span class="form-label">Preferred Time of Day</span>
+              <div class="form-options-inline">
+                <label>
+                  <input type="checkbox" name="preferred_time[]" value="8-12" /> 8am - 12pm
+                </label>
+                <label>
+                  <input type="checkbox" name="preferred_time[]" value="12-4" /> 12pm - 4pm
+                </label>
+                <label>
+                  <input type="checkbox" name="preferred_time[]" value="4-8" /> 4pm - 8pm
+                </label>
+              </div>
+              <label for="other_time" class="form-label" style="margin-top: 0.35rem;">
+                Other time preference
+              </label>
+              <input
+                id="other_time"
+                name="other_time"
+                type="text"
+                class="form-input"
+                placeholder="If you have a specific time window in mind"
+              />
+            </div>
+
+            <div class="form-group">
+              <span class="form-label">Preferred contact method</span>
+              <div class="form-options-inline">
+                <label>
+                  <input type="radio" name="contact_method" value="Phone" /> Phone
+                </label>
+                <label>
+                  <input type="radio" name="contact_method" value="Email" /> Email
+                </label>
+                <label>
+                  <input type="radio" name="contact_method" value="Text" /> Text
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label">Best time to be reached</span>
+              <div class="form-options-inline">
+                <label>
+                  <input type="checkbox" name="best_time[]" value="Morning" /> Morning
+                </label>
+                <label>
+                  <input type="checkbox" name="best_time[]" value="Afternoon" /> Afternoon
+                </label>
+                <label>
+                  <input type="checkbox" name="best_time[]" value="Evening" /> Evening
+                </label>
+              </div>
+            </div>
+
+            <!-- CONSENT -->
+            <h2 class="form-section-heading">Consent</h2>
+
+            <div class="form-group">
+              <label class="form-checkbox">
+                <input
+                  type="checkbox"
+                  name="consent"
+                  value="Yes"
+                  required
+                />
+                <span>
+                  I confirm and agree that the information provided in this Client Intake Form
+                  is accurate.
+                </span>
+              </label>
+            </div>
+
+            <div class="form-group form-group-inline">
+              <div>
+                <label for="signature" class="form-label">Signature (type full name)</label>
+                <input
+                  id="signature"
+                  name="signature"
+                  type="text"
+                  class="form-input"
+                  required
+                />
+              </div>
+              <div>
+                <label for="date" class="form-label">Date</label>
+                <input id="date" name="date" type="date" class="form-input" required />
+              </div>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">
+              Submit Intake Form
+            </button>
+          </form>
+
+          <div class="stack-center" style="margin-top: 1.5rem;">
+            <p style="font-size: 0.85rem; opacity: 0.9;">
+              After you submit this form, we’ll review your information and follow up to confirm
+              your consultation date and details.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-col">
+          <div class="footer-title">Phone</div>
+          <a href="tel:555-555-5555">(555) 555-5555</a>
+          <div class="footer-title" style="margin-top: 0.75rem;">Email</div>
+          <a href="mailto:hello@example.com">hello@example.com</a>
+          <div style="margin-top: 1rem;">
+            <a href="intake.html" class="btn-primary">Request Consultation</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-title">Explore</div>
+          <div><a href="gallery.html">Gallery</a></div>
+          <div><a href="services.html">Services</a></div>
+          <div><a href="pricing.html">Pricing</a></div>
+        </div>
+
+        <div class="footer-col footer-logo">
+          <img src="images/logo-1.png" alt="The Magnificat Method Logo" />
+        </div>
+
+        <div class="footer-col" style="text-align: right;">
+          <div class="footer-title">Follow me</div>
+          <div class="footer-social">
+            <a class="social-icon" href="#" aria-label="Instagram">📸</a>
+            <a class="social-icon" href="#" aria-label="LinkedIn">in</a>
+            <a class="social-icon" href="#" aria-label="Facebook">f</a>
+            <a class="social-icon" href="#" aria-label="TikTok">♬</a>
+            <a class="social-icon" href="#" aria-label="X">𝕏</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © <span id="year-placeholder">2025</span> The Magnificat Method. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
